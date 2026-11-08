@@ -5,30 +5,109 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>US Census 2010 Surname Data</title>
   <style>
-    body { font-family: system-ui, -apple-system, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #222; }
-    h1 { margin-bottom: 0.3em; }
-    .pay { background: #f6f6f6; border: 1px solid #ddd; border-radius: 8px; padding: 16px 20px; margin: 24px 0; }
-    .pay strong { display: block; margin-bottom: 6px; }
-    code { background: #eee; padding: 2px 6px; border-radius: 4px; }
-    a { color: #0366d6; }
+    :root {
+      --bg: #fafafa;
+      --card: #ffffff;
+      --text: #1a1a1a;
+      --muted: #555;
+      --border: #e5e5e5;
+      --accent: #0f766e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 24px 64px;
+    }
+    h1 {
+      font-size: 1.85rem;
+      margin: 0 0 8px;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      color: var(--muted);
+      margin-bottom: 32px;
+      font-size: 1.05rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+    .card h2 {
+      margin: 0 0 12px;
+      font-size: 1.15rem;
+    }
+    .pay-box {
+      background: #f0fdfa;
+      border: 1px solid #99f6e4;
+      border-radius: 10px;
+      padding: 20px 24px;
+    }
+    .pay-box strong {
+      display: block;
+      margin-bottom: 10px;
+      font-size: 1.05rem;
+    }
+    code {
+      background: #e2e8f0;
+      padding: 3px 8px;
+      border-radius: 5px;
+      font-size: 0.95em;
+    }
+    ul { padding-left: 1.25rem; margin: 8px 0; }
+    li { margin-bottom: 4px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .footer {
+      margin-top: 40px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
   </style>
 </head>
 <body>
-  <h1>US Census 2010 Surname Data</h1>
-  <p>Clean, structured Excel spreadsheets of 2010 U.S. Census Bureau surname data with full demographic breakdowns.</p>
-  
-  <p><strong>Columns:</strong> Rank · Surname · Count (2010) · Per 100k · % White · % Black · % API · % AIAN · % 2+ Races · % Hispanic</p>
-  
-  <p>Professionally formatted files (frozen headers, number formats, alternating rows, auto-filter). Available in rank-range batches.</p>
+  <div class="container">
+    <h1>US Census 2010 Surname Data</h1>
+    <p class="subtitle">Clean, structured Excel files with full demographic breakdowns — ready for analysis, research, or apps.</p>
 
-  <div class="pay">
-    <strong>Purchase / Contact</strong>
-    PayPal: <code>crh2509@icloud.com</code><br>
-    Signal / Phone: <code>671-456-6963</code> (671.I KNOW ME)
+    <div class="card">
+      <h2>What’s included</h2>
+      <p>Each file contains:</p>
+      <ul>
+        <li>Rank, Surname, Count (2010), Per 100k</li>
+        <li>% White, % Black, % API, % AIAN, % 2+ Races, % Hispanic</li>
+        <li>Frozen headers, number formats, alternating rows, auto-filter</li>
+      </ul>
+      <p>Data currently available through approximately <strong>rank 90,000</strong> in 5,000-rank batches.</p>
+    </div>
+
+    <div class="card">
+      <h2>Free sample</h2>
+      <p>Download a small sample to inspect the structure and quality:</p>
+      <p><a href="sample-surnames.csv"><strong>sample-surnames.csv</strong></a></p>
+    </div>
+
+    <div class="pay-box">
+      <strong>Purchase / Contact</strong>
+      PayPal: <code>crh2509@icloud.com</code><br><br>
+      Signal / Phone: <code>671-456-6963</code> (671.I KNOW ME)
+      <p style="margin: 14px 0 0; font-size: 0.95rem;">Message with the rank range(s) you want. Files delivered after payment.</p>
+    </div>
+
+    <div class="footer">
+      <a href="https://github.com/ram133/census">View repository on GitHub</a>
+    </div>
   </div>
-
-  <p>Free sample files coming soon. Reach out via PayPal or Signal to buy specific rank ranges or larger sets. Files delivered after payment.</p>
-
-  <p><a href="https://github.com/ram133/census">View on GitHub</a></p>
 </body>
 </html>
